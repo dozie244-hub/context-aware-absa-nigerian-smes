@@ -11,6 +11,6 @@ This repository contains the graded MSc research seminar and ongoing dissertatio
 
 Research Focus
 
-• Problem: Customer feedback in Nigerian SMEs frequently blends Standard English, Nigerian English, and Nigerian Pidgin with informal orthography and implicit aspects, causing standard sentiment models to fail.
-• Approach: Context-aware transformer architectures for extracting fine-grained aspect categories, aspect terms, and sentiment polarity from noisy, code-mixed user feedback.
-• Status: MSc Seminar completed and graded; full dissertation experiments concluding ahead of April 2027 defense/results.
+Problem: Customer feedback in Nigerian SMEs frequently blends Standard English, Nigerian English, and Nigerian Pidgin with informal orthography and implicit aspects, causing standard sentiment models to fail.
+Approach: Context-aware transformer architectures for extracting fine-grained aspect categories, aspect terms, and sentiment polarity from noisy, code-mixed user feedback.
+Status: MSc Seminar completed and graded; full dissertation experiments concluding ahead of April 2027 defense/results.
